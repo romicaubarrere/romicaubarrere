@@ -23,8 +23,7 @@ I work at the intersection of product, technology and delivery. I enjoy taking i
 | --- | --- |
 | [Personal portfolio](https://github.com/romicaubarrere/personal) | Product ownership, Astro, design evolution, testing and deployment workflows. |
 | [Bajamegas](https://github.com/romicaubarrere/bajamegas) | Browser-based video compression, privacy-oriented processing and automated verification. |
-| [Monopoly Mobile](https://github.com/romicaubarrere/monopoly-mobile) | Mobile product development, modular architecture, pinned toolchains and CI quality gates. |
-| [Día del Patrimonio 2026](https://github.com/romicaubarrere/dia-del-patrimonio-2026) | Independent digital guide for discovering cultural activities in Uruguay. |
+| [Monopoly Mobile](https://github.com/romicaubarrere/monopoly-mobile) | Paused project; mobile product foundation, modular architecture and CI quality gates. |
 
 More about my work, projects and professional journey: [rominacaubarrere.com](https://rominacaubarrere.com).
 
