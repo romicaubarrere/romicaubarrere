@@ -22,7 +22,7 @@ I work at the intersection of product, technology and delivery. I enjoy taking i
 | Project | What it demonstrates |
 | --- | --- |
 | [Personal portfolio](https://github.com/romicaubarrere/personal) | Product ownership, Astro, design evolution, testing and deployment workflows. |
-| [Cajito (formerly Bajamegas)](https://github.com/romicaubarrere/bajamegas) | Browser-based digital toolbox for files, PDF, OCR and transcription; rebranding in progress. |
+| [Cajito (formerly Bajamegas)](https://github.com/romicaubarrere/bajamegas) | Browser-based digital toolbox for files, PDF, OCR and transcription. Rebrand integrated; [security and browser regression evidence](https://github.com/romicaubarrere/bajamegas/actions/runs/49865109392). |
 | [Monopoly Mobile](https://github.com/romicaubarrere/monopoly-mobile) | Paused project; mobile product foundation, modular architecture and CI quality gates. |
 
 More about my work, projects and professional journey: [rominacaubarrere.com](https://rominacaubarrere.com).
