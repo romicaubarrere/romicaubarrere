@@ -27,6 +27,10 @@ I work at the intersection of product, technology and delivery. I enjoy taking i
 
 More about my work, projects and professional journey: [rominacaubarrere.com](https://rominacaubarrere.com).
 
+## Technical Project Management resources
+
+[Technical PM Playbook](https://github.com/romicaubarrere/personal/tree/main/docs/technical-pm-playbook) — public reference library with software delivery guides and reusable templates for discovery, backlog management, risks, decisions, QA evidence and stakeholder communication. Synthetic examples; no employer or client information.
+
 ## Beyond software
 
 I'm interested in technical education, cybersecurity, emerging technologies and communities that make technology more accessible. I'm a Women Techmakers Ambassador and enjoy connecting people, ideas and opportunities.
