@@ -21,9 +21,12 @@ I work at the intersection of product, technology and delivery. I enjoy taking i
 
 | Project | What it demonstrates |
 | --- | --- |
+| Social Hub *(private repository)* | My own platform to plan, approve and analyze social media posts, built to gradually replace the commercial tool I use today. Publishing for a brand is risky, so real publishing stays off until each network connection and a duplicate-safe publishing engine are proven. |
+| Performance Hub *(private repository)* | A personal system to record goals, feedback and evidence of my professional growth, designed around privacy: two-factor sign-in, per-owner database permissions and encrypted backups. |
 | [Personal portfolio](https://github.com/romicaubarrere/personal) | Product ownership, Astro, design evolution, testing and deployment workflows. |
 | [Cajito (formerly Bajamegas)](https://github.com/romicaubarrere/bajamegas) | Browser-based digital toolbox for files, PDF, OCR and transcription. Rebrand integrated; [security and browser regression evidence](https://github.com/romicaubarrere/bajamegas/actions/runs/49865109392). |
-| [Monopoly Mobile](https://github.com/romicaubarrere/monopoly-mobile) | Paused project; mobile product foundation, modular architecture and CI quality gates. |
+
+Social Hub and Performance Hub keep their code private. I tell what each one is, its risks and something that went wrong and how I fixed it on [my portfolio](https://rominacaubarrere.com/en.html#proyectos).
 
 More about my work, projects and professional journey: [rominacaubarrere.com](https://rominacaubarrere.com).
 
@@ -42,5 +45,7 @@ I'm interested in technical education, cybersecurity, emerging technologies and 
 ## Sobre mí
 
 Soy Project Manager con formación en tecnologías de la información. Me involucro en todo el ciclo de vida de los productos: desde entender el problema hasta validar la calidad y acompañar el despliegue. En este perfil comparto proyectos, decisiones técnicas y aprendizajes.
+
+Dos de mis productos propios, Social Hub y Performance Hub, tienen el código privado: los cuento en mi portfolio.
 
 [Mi portfolio](https://rominacaubarrere.com)
